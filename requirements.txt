@@ -1,0 +1,7 @@
+flask>=3.0
+pandas
+scikit-learn
+sentence-transformers
+pdfplumber
+numpy
+streamlit

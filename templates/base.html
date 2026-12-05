@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Smart Finder{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="{% block body_class %}{% endblock %}">
+
+    <nav class="navbar">
+        <a href="/" class="nav-brand">🔍 Smart Finder</a>
+        <div class="nav-links">
+            <a href="/jobs"     class="nav-link {% if active == 'jobs'     %}active{% endif %}">💼 Job Finder</a>
+            <a href="/products" class="nav-link {% if active == 'products' %}active{% endif %}">🛍️ Product Search</a>
+        </div>
+    </nav>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+</body>
+</html>

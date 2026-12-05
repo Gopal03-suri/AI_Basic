@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Smart Finder{% endblock %}
+{% block body_class %}landing-page{% endblock %}
+
+{% block content %}
+<div class="landing">
+    <h1>Smart Finder</h1>
+    <p class="tagline">Find the right job or product, instantly</p>
+    <div class="cards">
+        <a href="/jobs" class="card jobs">
+            <span class="icon">💼</span>
+            <h2>Job Finder</h2>
+            <p>Match your skills or CV against real job postings using AI</p>
+        </a>
+        <a href="/products" class="card products">
+            <span class="icon">🛍️</span>
+            <h2>Product Search</h2>
+            <p>Discover products tailored to your needs instantly</p>
+        </a>
+    </div>
+</div>
+{% endblock %}

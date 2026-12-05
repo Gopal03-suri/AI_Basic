@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block title %}Product Search – Smart Finder{% endblock %}
+{% set active = "products" %}
+
+{% block content %}
+<div class="inner-page">
+
+    <div class="page-header">
+        <span class="page-icon">🛍️</span>
+        <h1>Product Search</h1>
+        <p>Describe what you're looking for and we'll find the best matches</p>
+    </div>
+
+    <form method="POST" class="search-form">
+        <textarea name="query" rows="3"
+            placeholder="e.g. wireless noise cancelling headphones, gaming laptop with RTX 4060, organic rice brand...">{{ query }}</textarea>
+        <button type="submit">🔍 Find Similar Products</button>
+    </form>
+
+    {% if empty_query %}
+    <div class="state-msg state-warn">
+        ⚠️ Please enter a product description before searching.
+    </div>
+
+    {% elif results %}
+    <p class="results-count">Showing {{ results|length }} matches for "<strong>{{ query }}</strong>"</p>
+    <div class="results-grid">
+        {% for r in results %}
+        <div class="result-card">
+            <div class="result-score">{{ r['Score (%)'] }}% match</div>
+            <h3 class="result-title">{{ r['Title'] }}</h3>
+            <span class="result-category">{{ r['Sub Category'] }}</span>
+            {% if r['Price'] and r['Price'] != 'nan' %}
+            <div class="result-price">{{ r['Price'] }}</div>
+            {% endif %}
+        </div>
+        {% endfor %}
+    </div>
+
+    {% elif query %}
+    <div class="state-msg state-error">
+        ❌ Sorry! "<strong>{{ query }}</strong>" is not in our database.
+        <br>Try searching for electronics, laptops, headphones, groceries, or household products.
+    </div>
+    {% endif %}
+
+</div>
+{% endblock %}

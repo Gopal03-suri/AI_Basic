@@ -1,0 +1,243 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f0f4f8;
+    min-height: 100vh;
+}
+
+/* ── Navbar ──────────────────────────────────────────────────────────────── */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.9rem 2rem;
+    background: #fff;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.07);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-brand {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #1a202c;
+    text-decoration: none;
+}
+
+.nav-links { display: flex; gap: 0.5rem; }
+
+.nav-link {
+    padding: 0.45rem 1rem;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #4a5568;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: background 0.15s, color 0.15s;
+}
+.nav-link:hover  { background: #f0f4f8; color: #1a202c; }
+.nav-link.active { background: #ede9fe; color: #4f46e5; font-weight: 600; }
+
+/* ── Landing page ────────────────────────────────────────────────────────── */
+.landing-page main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 57px);
+}
+
+.landing { text-align: center; padding: 2rem; }
+
+.landing h1 {
+    font-size: 2.8rem;
+    color: #1a202c;
+    margin-bottom: 0.4rem;
+}
+
+.landing .tagline {
+    font-size: 1.1rem;
+    color: #718096;
+    margin-bottom: 3rem;
+}
+
+.cards {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 2.5rem 3rem;
+    width: 260px;
+    text-decoration: none;
+    color: #1a202c;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 32px rgba(0,0,0,0.14);
+}
+.card .icon  { font-size: 3rem; }
+.card h2     { font-size: 1.3rem; font-weight: 600; }
+.card p      { font-size: 0.9rem; color: #718096; text-align: center; }
+.card.jobs     { border-top: 4px solid #4f46e5; }
+.card.products { border-top: 4px solid #059669; }
+
+/* ── Inner pages (job finder, product search) ────────────────────────────── */
+.inner-page {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 2.5rem 2rem;
+}
+
+/* ── Job Finder bridge box ───────────────────────────────────────────────── */
+.bridge-box {
+    background: #fff;
+    border-radius: 16px;
+    padding: 3rem;
+    max-width: 480px;
+    margin: 4rem auto 0;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    text-align: center;
+}
+.bridge-icon { font-size: 3rem; margin-bottom: 1rem; }
+.bridge-box h2 { font-size: 1.8rem; margin-bottom: 0.8rem; color: #1a202c; }
+.bridge-box p  { color: #718096; margin-bottom: 2rem; line-height: 1.6; }
+
+.btn {
+    display: inline-block;
+    padding: 0.75rem 2rem;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+.btn-jobs { background: #4f46e5; color: #fff; }
+.btn-jobs:hover { background: #4338ca; }
+
+/* ── Product search page ─────────────────────────────────────────────────── */
+.page-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+.page-header .page-icon { font-size: 2.5rem; display: block; margin-bottom: 0.5rem; }
+.page-header h1 { font-size: 2rem; color: #1a202c; margin-bottom: 0.4rem; }
+.page-header p  { color: #718096; }
+
+.search-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+}
+.search-form textarea {
+    width: 100%;
+    padding: 0.85rem 1rem;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-family: inherit;
+    resize: vertical;
+    transition: border-color 0.2s;
+}
+.search-form textarea:focus { outline: none; border-color: #059669; }
+.search-form button {
+    align-self: flex-start;
+    background: #059669;
+    color: #fff;
+    border: none;
+    padding: 0.75rem 2rem;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.search-form button:hover { background: #047857; }
+
+/* ── State messages ──────────────────────────────────────────────────────── */
+.state-msg {
+    padding: 1rem 1.25rem;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+}
+.state-warn  { background: #fefce8; color: #854d0e; border: 1px solid #fde68a; }
+.state-info  { background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; }
+.state-error { background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
+
+/* ── Results ─────────────────────────────────────────────────────────────── */
+.results-count {
+    font-size: 0.9rem;
+    color: #718096;
+    margin-bottom: 1.25rem;
+}
+.results-count strong { color: #1a202c; }
+
+.results-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1.25rem;
+}
+
+.result-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 1.25rem;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    border-top: 3px solid #059669;
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+.result-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.11);
+}
+
+.result-score {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #059669;
+    background: #d1fae5;
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    align-self: flex-start;
+}
+
+.result-title {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #1a202c;
+    line-height: 1.4;
+}
+
+.result-category {
+    font-size: 0.8rem;
+    color: #fff;
+    background: #4f46e5;
+    padding: 0.15rem 0.55rem;
+    border-radius: 999px;
+    align-self: flex-start;
+}
+
+.result-price {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #374151;
+    margin-top: auto;
+    padding-top: 0.5rem;
+    border-top: 1px solid #f0f4f8;
+}

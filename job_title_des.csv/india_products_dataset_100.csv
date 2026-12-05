@@ -1,0 +1,101 @@
+ProductID,ProductName,Category,Brand,PriceINR,Description
+1,Fortune Rice 1,Rice,Fortune,50,Rice product by Fortune suitable for everyday household use in India.
+2,Aashirvaad Atta 1,Atta,Aashirvaad,85,Atta product by Aashirvaad suitable for everyday household use in India.
+3,Tata Tea Tea 1,Tea,Tata Tea,120,Tea product by Tata Tea suitable for everyday household use in India.
+4,Nescafe Coffee 1,Coffee,Nescafe,155,Coffee product by Nescafe suitable for everyday household use in India.
+5,Parle Biscuits 1,Biscuits,Parle,190,Biscuits product by Parle suitable for everyday household use in India.
+6,Dove Soap 1,Soap,Dove,225,Soap product by Dove suitable for everyday household use in India.
+7,Clinic Plus Shampoo 1,Shampoo,Clinic Plus,260,Shampoo product by Clinic Plus suitable for everyday household use in India.
+8,Colgate Toothpaste 1,Toothpaste,Colgate,295,Toothpaste product by Colgate suitable for everyday household use in India.
+9,Saffola Cooking Oil 1,Cooking Oil,Saffola,330,Cooking Oil product by Saffola suitable for everyday household use in India.
+10,Tata Salt Salt 1,Salt,Tata Salt,365,Salt product by Tata Salt suitable for everyday household use in India.
+11,Fortune Rice 2,Rice,Fortune,70,Rice product by Fortune suitable for everyday household use in India.
+12,Aashirvaad Atta 2,Atta,Aashirvaad,105,Atta product by Aashirvaad suitable for everyday household use in India.
+13,Tata Tea Tea 2,Tea,Tata Tea,140,Tea product by Tata Tea suitable for everyday household use in India.
+14,Nescafe Coffee 2,Coffee,Nescafe,175,Coffee product by Nescafe suitable for everyday household use in India.
+15,Parle Biscuits 2,Biscuits,Parle,210,Biscuits product by Parle suitable for everyday household use in India.
+16,Dove Soap 2,Soap,Dove,245,Soap product by Dove suitable for everyday household use in India.
+17,Clinic Plus Shampoo 2,Shampoo,Clinic Plus,280,Shampoo product by Clinic Plus suitable for everyday household use in India.
+18,Colgate Toothpaste 2,Toothpaste,Colgate,315,Toothpaste product by Colgate suitable for everyday household use in India.
+19,Saffola Cooking Oil 2,Cooking Oil,Saffola,350,Cooking Oil product by Saffola suitable for everyday household use in India.
+20,Tata Salt Salt 2,Salt,Tata Salt,385,Salt product by Tata Salt suitable for everyday household use in India.
+21,Fortune Rice 3,Rice,Fortune,90,Rice product by Fortune suitable for everyday household use in India.
+22,Aashirvaad Atta 3,Atta,Aashirvaad,125,Atta product by Aashirvaad suitable for everyday household use in India.
+23,Tata Tea Tea 3,Tea,Tata Tea,160,Tea product by Tata Tea suitable for everyday household use in India.
+24,Nescafe Coffee 3,Coffee,Nescafe,195,Coffee product by Nescafe suitable for everyday household use in India.
+25,Parle Biscuits 3,Biscuits,Parle,230,Biscuits product by Parle suitable for everyday household use in India.
+26,Dove Soap 3,Soap,Dove,265,Soap product by Dove suitable for everyday household use in India.
+27,Clinic Plus Shampoo 3,Shampoo,Clinic Plus,300,Shampoo product by Clinic Plus suitable for everyday household use in India.
+28,Colgate Toothpaste 3,Toothpaste,Colgate,335,Toothpaste product by Colgate suitable for everyday household use in India.
+29,Saffola Cooking Oil 3,Cooking Oil,Saffola,370,Cooking Oil product by Saffola suitable for everyday household use in India.
+30,Tata Salt Salt 3,Salt,Tata Salt,405,Salt product by Tata Salt suitable for everyday household use in India.
+31,Fortune Rice 4,Rice,Fortune,110,Rice product by Fortune suitable for everyday household use in India.
+32,Aashirvaad Atta 4,Atta,Aashirvaad,145,Atta product by Aashirvaad suitable for everyday household use in India.
+33,Tata Tea Tea 4,Tea,Tata Tea,180,Tea product by Tata Tea suitable for everyday household use in India.
+34,Nescafe Coffee 4,Coffee,Nescafe,215,Coffee product by Nescafe suitable for everyday household use in India.
+35,Parle Biscuits 4,Biscuits,Parle,250,Biscuits product by Parle suitable for everyday household use in India.
+36,Dove Soap 4,Soap,Dove,285,Soap product by Dove suitable for everyday household use in India.
+37,Clinic Plus Shampoo 4,Shampoo,Clinic Plus,320,Shampoo product by Clinic Plus suitable for everyday household use in India.
+38,Colgate Toothpaste 4,Toothpaste,Colgate,355,Toothpaste product by Colgate suitable for everyday household use in India.
+39,Saffola Cooking Oil 4,Cooking Oil,Saffola,390,Cooking Oil product by Saffola suitable for everyday household use in India.
+40,Tata Salt Salt 4,Salt,Tata Salt,425,Salt product by Tata Salt suitable for everyday household use in India.
+41,Fortune Rice 5,Rice,Fortune,130,Rice product by Fortune suitable for everyday household use in India.
+42,Aashirvaad Atta 5,Atta,Aashirvaad,165,Atta product by Aashirvaad suitable for everyday household use in India.
+43,Tata Tea Tea 5,Tea,Tata Tea,200,Tea product by Tata Tea suitable for everyday household use in India.
+44,Nescafe Coffee 5,Coffee,Nescafe,235,Coffee product by Nescafe suitable for everyday household use in India.
+45,Parle Biscuits 5,Biscuits,Parle,270,Biscuits product by Parle suitable for everyday household use in India.
+46,Dove Soap 5,Soap,Dove,305,Soap product by Dove suitable for everyday household use in India.
+47,Clinic Plus Shampoo 5,Shampoo,Clinic Plus,340,Shampoo product by Clinic Plus suitable for everyday household use in India.
+48,Colgate Toothpaste 5,Toothpaste,Colgate,375,Toothpaste product by Colgate suitable for everyday household use in India.
+49,Saffola Cooking Oil 5,Cooking Oil,Saffola,410,Cooking Oil product by Saffola suitable for everyday household use in India.
+50,Tata Salt Salt 5,Salt,Tata Salt,445,Salt product by Tata Salt suitable for everyday household use in India.
+51,Fortune Rice 6,Rice,Fortune,150,Rice product by Fortune suitable for everyday household use in India.
+52,Aashirvaad Atta 6,Atta,Aashirvaad,185,Atta product by Aashirvaad suitable for everyday household use in India.
+53,Tata Tea Tea 6,Tea,Tata Tea,220,Tea product by Tata Tea suitable for everyday household use in India.
+54,Nescafe Coffee 6,Coffee,Nescafe,255,Coffee product by Nescafe suitable for everyday household use in India.
+55,Parle Biscuits 6,Biscuits,Parle,290,Biscuits product by Parle suitable for everyday household use in India.
+56,Dove Soap 6,Soap,Dove,325,Soap product by Dove suitable for everyday household use in India.
+57,Clinic Plus Shampoo 6,Shampoo,Clinic Plus,360,Shampoo product by Clinic Plus suitable for everyday household use in India.
+58,Colgate Toothpaste 6,Toothpaste,Colgate,395,Toothpaste product by Colgate suitable for everyday household use in India.
+59,Saffola Cooking Oil 6,Cooking Oil,Saffola,430,Cooking Oil product by Saffola suitable for everyday household use in India.
+60,Tata Salt Salt 6,Salt,Tata Salt,465,Salt product by Tata Salt suitable for everyday household use in India.
+61,Fortune Rice 7,Rice,Fortune,170,Rice product by Fortune suitable for everyday household use in India.
+62,Aashirvaad Atta 7,Atta,Aashirvaad,205,Atta product by Aashirvaad suitable for everyday household use in India.
+63,Tata Tea Tea 7,Tea,Tata Tea,240,Tea product by Tata Tea suitable for everyday household use in India.
+64,Nescafe Coffee 7,Coffee,Nescafe,275,Coffee product by Nescafe suitable for everyday household use in India.
+65,Parle Biscuits 7,Biscuits,Parle,310,Biscuits product by Parle suitable for everyday household use in India.
+66,Dove Soap 7,Soap,Dove,345,Soap product by Dove suitable for everyday household use in India.
+67,Clinic Plus Shampoo 7,Shampoo,Clinic Plus,380,Shampoo product by Clinic Plus suitable for everyday household use in India.
+68,Colgate Toothpaste 7,Toothpaste,Colgate,415,Toothpaste product by Colgate suitable for everyday household use in India.
+69,Saffola Cooking Oil 7,Cooking Oil,Saffola,450,Cooking Oil product by Saffola suitable for everyday household use in India.
+70,Tata Salt Salt 7,Salt,Tata Salt,485,Salt product by Tata Salt suitable for everyday household use in India.
+71,Fortune Rice 8,Rice,Fortune,190,Rice product by Fortune suitable for everyday household use in India.
+72,Aashirvaad Atta 8,Atta,Aashirvaad,225,Atta product by Aashirvaad suitable for everyday household use in India.
+73,Tata Tea Tea 8,Tea,Tata Tea,260,Tea product by Tata Tea suitable for everyday household use in India.
+74,Nescafe Coffee 8,Coffee,Nescafe,295,Coffee product by Nescafe suitable for everyday household use in India.
+75,Parle Biscuits 8,Biscuits,Parle,330,Biscuits product by Parle suitable for everyday household use in India.
+76,Dove Soap 8,Soap,Dove,365,Soap product by Dove suitable for everyday household use in India.
+77,Clinic Plus Shampoo 8,Shampoo,Clinic Plus,400,Shampoo product by Clinic Plus suitable for everyday household use in India.
+78,Colgate Toothpaste 8,Toothpaste,Colgate,435,Toothpaste product by Colgate suitable for everyday household use in India.
+79,Saffola Cooking Oil 8,Cooking Oil,Saffola,470,Cooking Oil product by Saffola suitable for everyday household use in India.
+80,Tata Salt Salt 8,Salt,Tata Salt,505,Salt product by Tata Salt suitable for everyday household use in India.
+81,Fortune Rice 9,Rice,Fortune,210,Rice product by Fortune suitable for everyday household use in India.
+82,Aashirvaad Atta 9,Atta,Aashirvaad,245,Atta product by Aashirvaad suitable for everyday household use in India.
+83,Tata Tea Tea 9,Tea,Tata Tea,280,Tea product by Tata Tea suitable for everyday household use in India.
+84,Nescafe Coffee 9,Coffee,Nescafe,315,Coffee product by Nescafe suitable for everyday household use in India.
+85,Parle Biscuits 9,Biscuits,Parle,350,Biscuits product by Parle suitable for everyday household use in India.
+86,Dove Soap 9,Soap,Dove,385,Soap product by Dove suitable for everyday household use in India.
+87,Clinic Plus Shampoo 9,Shampoo,Clinic Plus,420,Shampoo product by Clinic Plus suitable for everyday household use in India.
+88,Colgate Toothpaste 9,Toothpaste,Colgate,455,Toothpaste product by Colgate suitable for everyday household use in India.
+89,Saffola Cooking Oil 9,Cooking Oil,Saffola,490,Cooking Oil product by Saffola suitable for everyday household use in India.
+90,Tata Salt Salt 9,Salt,Tata Salt,525,Salt product by Tata Salt suitable for everyday household use in India.
+91,Fortune Rice 10,Rice,Fortune,230,Rice product by Fortune suitable for everyday household use in India.
+92,Aashirvaad Atta 10,Atta,Aashirvaad,265,Atta product by Aashirvaad suitable for everyday household use in India.
+93,Tata Tea Tea 10,Tea,Tata Tea,300,Tea product by Tata Tea suitable for everyday household use in India.
+94,Nescafe Coffee 10,Coffee,Nescafe,335,Coffee product by Nescafe suitable for everyday household use in India.
+95,Parle Biscuits 10,Biscuits,Parle,370,Biscuits product by Parle suitable for everyday household use in India.
+96,Dove Soap 10,Soap,Dove,405,Soap product by Dove suitable for everyday household use in India.
+97,Clinic Plus Shampoo 10,Shampoo,Clinic Plus,440,Shampoo product by Clinic Plus suitable for everyday household use in India.
+98,Colgate Toothpaste 10,Toothpaste,Colgate,475,Toothpaste product by Colgate suitable for everyday household use in India.
+99,Saffola Cooking Oil 10,Cooking Oil,Saffola,510,Cooking Oil product by Saffola suitable for everyday household use in India.
+100,Tata Salt Salt 10,Salt,Tata Salt,545,Salt product by Tata Salt suitable for everyday household use in India.
